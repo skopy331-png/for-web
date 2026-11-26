@@ -18,7 +18,7 @@ import {
   Symbol,
 } from "@revolt/ui";
 
-import Wordmark from "../../public/assets/web/wordmark.svg?component-solid";
+import Logo from "../assets/logo.png";
 
 import { HeaderIcon } from "./common/CommonHeader";
 
@@ -107,12 +107,15 @@ export function HomePage() {
       </Header>
       <div use:scrollable={{ class: content() }}>
         <Column>
-          <Wordmark
-            class={css({
-              width: "160px",
-              fill: "var(--md-sys-color-on-surface)",
-            })}
-          />
+          <img
+  src={Logo}
+  alt="A.K.H.K"
+  class={css({
+    width: "160px",
+    height: "auto",
+    objectFit: "contain",
+  })}
+/>
         </Column>
         <Buttons>
           <SeparatedColumn>
